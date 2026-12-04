@@ -1,0 +1,27 @@
+[llm]
+provider = "openai"
+base_url = ""
+text_model = ""
+api_key_env = "GALPET_API_KEY"
+
+[persona]
+default = "fairy"
+
+[games.zzz]
+title = "绝区零"
+process = "ZenlessZoneZero.exe"
+ocr_profile = "zzz"
+
+[voice]
+enabled = true
+auto_start = false
+server_dir = ""
+server_python = "runtime/python.exe"
+cache_max_mb = 128
+cache_keep_seconds = 604800
+
+[characters.fairy]
+endpoint = "http://127.0.0.1:9880"
+
+[characters.resona]
+endpoint = "http://127.0.0.1:9881"

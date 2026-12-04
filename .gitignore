@@ -1,0 +1,16 @@
+# Local settings, credentials, memory, logs, models and caches
+config.toml
+config.aniflive.toml
+.env
+.env.*
+data/
+.venv/
+.tmp/
+.claude/
+__pycache__/
+*.py[cod]
+
+# Local Fairy training sources and unused reference takes
+tools/
+docs/
+assets/voice_refs/fairy/*.wav

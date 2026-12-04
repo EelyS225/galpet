@@ -1,0 +1,57 @@
+{
+  "defaults": {
+    "text_lang": "zh",
+    "prompt_lang": "ja"
+  },
+  "fallback": "neutral",
+  "emotions": {
+    "neutral": [
+      {
+        "audio": "normal1.wav",
+        "text": "一昨年に株で一山当てて、桜工事一族全体の資産よりもプラスの収入を得てしまいまして、",
+        "lang": "ja"
+      },
+      {
+        "audio": "normal2.wav",
+        "text": "その寄付金を得るために一部のお嬢様たちは受験なしで入れるみたいです。",
+        "lang": "ja"
+      }
+    ],
+    "smug": {
+      "audio": "ironic.wav",
+      "text": "ちなみに、下着も履かないと今後一切協力しません。",
+      "lang": "ja",
+      "speed_factor": 0.98
+    },
+    "pout": {
+      "audio": "angry.wav",
+      "text": "またツッコミ入れましたね。妹、怒髪が点をつきました。",
+      "lang": "ja",
+      "speed_factor": 1.06
+    },
+    "surprised": {
+      "audio": "high.wav",
+      "text": "あ、変態で思い出しました。大変なことがあったんです。",
+      "lang": "ja",
+      "speed_factor": 1.05
+    },
+    "sad": {
+      "audio": "soft.wav",
+      "text": "ええ、彼はそんなふざけた真似を許してくれないでしょうね。",
+      "lang": "ja",
+      "speed_factor": 0.92
+    },
+    "angry": {
+      "audio": "angry.wav",
+      "text": "またツッコミ入れましたね。妹、怒髪が点をつきました。",
+      "lang": "ja",
+      "speed_factor": 1.08
+    },
+    "thinking": {
+      "audio": "asking.wav",
+      "text": "新しい生活になった時それが通じるとでも思ってるんですか？",
+      "lang": "ja",
+      "speed_factor": 0.95
+    }
+  }
+}
