@@ -1,0 +1,52 @@
+{
+  "defaults": {
+    "text_lang": "zh",
+    "prompt_lang": "zh"
+  },
+  "fallback": "neutral",
+  "emotions": {
+    "neutral": [
+      {
+        "audio": "8dad037ae10f1192.wav",
+        "text": "提示：检测到您的情绪模块波动，投影低频闪烁，边缘出现锯齿状失真，建议立即进行调整…",
+        "lang": "zh"
+      }
+    ],
+    "smug": {
+      "audio": "efbaca54e1587f3d.wav",
+      "text": "主人，作为您唯一的首席助手，Fairy会随时在其他同事发言之前，向您提供可行的策略。",
+      "lang": "zh",
+      "speed_factor": 0.98
+    },
+    "pout": {
+      "audio": "e555f0643980f922.wav",
+      "text": "否定。系统权限不支持调用实体载具。建议求助具备资源调度能力的个体。",
+      "lang": "zh",
+      "speed_factor": 1.0
+    },
+    "surprised": {
+      "audio": "5aafc99ee1cbd9ff.wav",
+      "text": "警告——！莱姆尼安空洞，全域以太活性正在接近历史观测峰值。",
+      "lang": "zh",
+      "speed_factor": 1.04
+    },
+    "sad": {
+      "audio": "4fd277053849f3b3_sad.wav",
+      "text": "主人，通讯目标「般岳」此刻身处莱姆尼安空洞内，暂时无法联系。",
+      "lang": "zh",
+      "speed_factor": 1.0
+    },
+    "angry": {
+      "audio": "a95b744f51df56f5.wav",
+      "text": "警告，莱姆尼安空洞，全域以太活性已超越历史观测峰值。",
+      "lang": "zh",
+      "speed_factor": 1.03
+    },
+    "thinking": {
+      "audio": "3ea9939bc4f74006.wav",
+      "text": "补充妄想天使是一个整体，其存在依赖于个体间的动态平衡，任何单点的缺失都将导致系统性停转。",
+      "lang": "zh",
+      "speed_factor": 0.96
+    }
+  }
+}

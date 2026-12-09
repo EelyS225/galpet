@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galpet 调试台</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <strong>Galpet</strong>
+      <span>调试台</span>
+      <em>本地调试 · 完整记忆 / 调用轨迹</em>
+    </div>
+    <div class="controls">
+      <button id="ocrToggle" disabled aria-pressed="false">OCR 状态加载中</button>
+      <span id="ocrStatus" class="status" role="status"></span>
+      <span id="gameTitle"></span>
+      <label>路线 <select id="branchSelect"></select></label>
+      <label class="check"><input type="checkbox" id="autoRefresh" checked> 自动刷新</label>
+      <button id="refreshBtn" class="primary">刷新</button>
+      <span id="statusText" class="status"></span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="tabs" id="tabs">
+      <button data-tab="turns" class="active">对话轨迹</button>
+      <button data-tab="companion">玩家 / 陪伴记忆</button>
+      <button data-tab="recall">检索 / 上下文预览</button>
+      <button data-tab="compaction">记忆整理</button>
+      <button data-tab="summaries">剧情记忆</button>
+      <button data-tab="characters">人物档案</button>
+      <button data-tab="facts">事实 / 伏笔</button>
+      <button data-tab="links">关联 / 预测 / 反应</button>
+      <button data-tab="events">原文事件</button>
+      <button data-tab="ops">批次 / 游标</button>
+      <button data-tab="trace">原始轨迹</button>
+    </nav>
+
+    <main id="content" class="content" data-scroll-pane="main">
+      <div class="empty">加载中…</div>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
